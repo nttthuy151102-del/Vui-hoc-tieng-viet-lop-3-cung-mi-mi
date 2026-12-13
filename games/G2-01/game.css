@@ -1,0 +1,237 @@
+#bee{position:relative;display:flex;flex-direction:column;isolation:isolate;min-height:100svh;overflow:hidden;color:#62300e;background:#86dbf7 url(assets/bg_flower_garden.webp) center/cover;animation:beeScene .65s ease-out}
+#bee.b-home{background-image:url(assets/bg_honeybee_home.webp)}
+#bee:focus{outline:none}
+#bee .bTop,#bee .bMeter,#bee .bActions,#bee .bPrize,#bee .example,#bee .paths button,.beePrefs label{display:flex;align-items:center;justify-content:center;gap:clamp(6px,1vw,16px)}
+#bee .bTop{width:100%;padding:8px 2.4%;position:relative;z-index:4;justify-content:flex-start;font-size:clamp(17px,2vw,28px)}
+#bee .bTop strong,#bee .bMeter{background:#fff9e6;border-radius:50px;padding:.2em .8em;box-shadow:0 3px #f4ac19;border:2px solid white;white-space:nowrap}
+#bee .bTop strong:empty{display:none}
+#bee .tools{margin-left:auto;gap:5px}
+#bee .icon{height:clamp(44px,7.5svh,68px);width:auto}
+#bee .sound{aspect-ratio:1.45}
+#bee .tools img{max-height:100%;height:100%;object-fit:contain}
+#bee .bMeter{margin:auto;line-height:1;font-weight:900;padding-block:0}
+#bee #score{color:#075ca5}
+#bee .hjar{width:clamp(60px,10svh,96px);aspect-ratio:1;position:relative;margin:-.15em 0}
+#bee .hjar img{width:100%;position:absolute;inset:0}
+#bee .nectar{clip-path:inset(var(--cut,100%) 0 0);transition:clip-path .38s ease-out}
+#bee .hjar .drip{top:-43%;height:85%;object-fit:contain}
+#bee .bStory{position:relative;flex:1;display:grid;place-items:center;padding:2vh 0 9vh;min-height:min(78svh,520px)}
+#bee .center{width:min(54vw,810px);display:grid;justify-items:center;gap:clamp(12px,2.7svh,28px);position:relative;z-index:1;text-align:center}
+#bee .center h1,#bee .center h2{color:#a64406;line-height:1.12;letter-spacing:-.025em;font-weight:1000;font-size:clamp(34px,4.7vw,80px);paint-order:stroke fill;-webkit-text-stroke:.14em #fffef4;filter:drop-shadow(0 .05em #e89613) drop-shadow(0 .06em .035em #66390b45)}
+#bee .center h2{font-size:clamp(24px,3.1vw,52px)}
+#bee.b-intro h1{font-size:clamp(60px,min(8.5vw,13vh),148px);color:#ed6b00;line-height:1;transform:rotate(-3deg);letter-spacing:-.04em}
+#bee h1 em{color:#077a58;font-style:normal}
+#bee .bStory>.cat,#bee .bStory>.little,#bee .butter,#bee .bush,#bee .petal,#bee .hive,#bee .arrived{position:absolute;pointer-events:none}
+#bee .bStory>.cat{width:min(36vw,63svh);left:-3%;bottom:11%;filter:drop-shadow(0 9px 5px #374a172b);animation:beeStand 3s ease-in-out infinite alternate}
+#bee .bStory>.little{width:min(23vw,39svh);right:2%;top:27%;animation:beeEntry .75s ease-out,beeBob 2.5s .75s ease-in-out infinite alternate}
+#bee .bush{width:22%;right:0;bottom:-5%}
+#bee .butter{width:6%;top:5%;left:19%;animation:beeBob 3.5s ease-in-out infinite alternate}
+#bee .petal{width:8%;right:10%;top:3%;transform:rotate(34deg)}
+#bee .sprouts{position:absolute;bottom:-3%;display:flex;align-items:flex-end;justify-content:center;gap:2vw;width:100%}
+#bee .sprouts img{width:min(9vw,16vh);animation:beePop .6s both}
+#bee .sprouts .empty{order:2;width:min(13vw,22vh)}
+#bee .sprouts .s3,#bee .sprouts .s4{order:3;animation-delay:.32s}
+#bee .sprouts .s2,#bee .sprouts .s3{margin-bottom:2.5vh;animation-delay:.16s}
+#bee .speech,#bee .task,#bee .bFeedback{width:100%;border:3px solid #ffb71c;box-shadow:0 4px 0 #e58d07,0 8px 12px #654a1d29;background:#fffef5;border-radius:24px;line-height:1.3;color:#472710;padding:15px 22px;font-size:clamp(17px,1.65vw,26px);font-weight:700;text-wrap:pretty}
+#bee .speech{text-align:left;position:relative;padding-right:36px}
+#bee .speech b{color:#0868af;margin-right:.55em;display:inline-block}
+#bee .yellow b{color:#a84800}
+#bee .speech i{right:12px;top:50%;transform:translateY(-50%);position:absolute;font-size:1.55em;color:#dc6800}
+#bee .end i{display:none}
+#bee .bActions{flex-wrap:wrap;gap:12px}
+#bee .btn{border:3px solid white;font-size:clamp(17px,1.7vw,28px);min-height:48px;line-height:1.12;padding:10px 22px;border-radius:40px}
+#bee .btn img{height:1.5em;width:auto}
+#bee .paths{width:min(100%,570px);display:grid;gap:16px}
+#bee .paths button{justify-content:flex-start;text-align:left;padding:6px 6%;background:linear-gradient(#fffde5,#ffe690);border:4px solid #fff;border-radius:26px;box-shadow:0 6px #da8014;font-size:clamp(19px,2.3vw,35px);line-height:1.22}
+#bee .paths button+button{color:#0b5867;background:linear-gradient(#f6ffec,#b3f59d);box-shadow:0 6px #499929}
+#bee .paths img{width:20%}
+#bee .paths small{display:block;font-size:.68em;font-weight:700}
+#bee .example img{width:min(13vw,19svh)}
+#bee .example img:nth-child(2){width:min(5vw,9svh)}
+#bee .glow{width:min(22vw,30svh);position:relative;filter:drop-shadow(0 0 23px #fffba2)}
+#bee .glow img+img{position:absolute;width:170%;max-width:none;top:-45%;left:-30%;animation:beeBob 1s infinite alternate}
+#bee .hive{width:min(18vw,32svh);right:4%;top:4%}
+#bee.b-home .little{width:min(15vw,23svh);left:22%;top:2%;animation:none}
+#bee .arrived{right:8%;bottom:11%;width:14%;opacity:0;transition:opacity .4s}
+#bee .arrived.show{opacity:1}
+#bee .bPrize>img{width:23%}
+#bee .center .stars{font-size:clamp(27px,4.5vw,68px)}
+#bee .bPrize .stars img{animation:beePop .4s both}
+#bee .bPrize .stars img:nth-child(2){animation-delay:.4s}
+#bee .bPrize .stars img:nth-child(3){animation-delay:.8s}
+#bee .beeAsk{width:min(98%,1480px);margin:auto;display:grid;grid-template-columns:17% 66% 17%;align-items:center;justify-items:center}
+#bee .beeAsk h1{width:100%;display:block;align-content:center;text-align:center;text-wrap:balance;line-height:1.24;font-size:clamp(21px,min(2.3vw,4.35svh),39px);min-height:clamp(114px,20svh,228px);padding:clamp(20px,3.7svh,38px) 6%;background:url(assets/question_frame_honey.webp) center/100% 100% no-repeat}
+#bee mark{background:none;color:#b93604}
+#bee .beeAsk .cat,#bee .perch{width:min(100%,23svh)}
+#bee .perch{position:relative;z-index:3}
+#bee .perch .little{width:89%;margin:auto;animation:beeBob 2.2s infinite alternate ease-in-out}
+#bee .perch .beeTravel{animation:none;width:65%}
+#bee .field{width:min(97%,1530px);margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;justify-items:center;gap:1%;padding-bottom:min(5svh,3vw)}
+#bee .bloom{width:min(100%,39svh);aspect-ratio:1;position:relative;display:grid;place-items:center;isolation:isolate;border-radius:50%;container-type:inline-size;filter:drop-shadow(0 4px 2px #8d490030)}
+#bee .bloom .face,#bee .stem,#bee .shine{position:absolute;width:100%;z-index:-1;top:0;left:0}
+#bee .stem{width:55%;left:23%;top:60%;z-index:-2}
+#bee .bloom b{position:absolute;bottom:1%;font-size:clamp(14px,1.3vw,22px);background:#0b6bc6;color:white;border:2px solid white;border-radius:50%;width:1.75em;aspect-ratio:1;display:grid;place-items:center}
+#bee .bloom span{line-height:1.14;font-size:clamp(17px,10cqw,34px);width:57%;text-wrap:balance}
+#bee .bloom.long span{width:87%;padding:.32em .22em;border-radius:20px;border:2px solid #fcc042;background:#fff7df;font-size:clamp(16px,7.6cqw,27px)}
+#bee .bloom:hover:enabled,#bee .reading{transform:translateY(-6px) scale(1.04);filter:drop-shadow(0 0 10px white)}
+#bee .lit{filter:drop-shadow(0 0 13px #fffacc);animation:beePop .58s both}
+#bee .lit span{color:#086036}
+#bee .lit b{background:#14864c}
+#bee .shut{transform:scale(.88);transition:transform .35s}
+#bee .shine{top:-27%;z-index:2}
+#bee .drop{position:fixed;width:48px;z-index:8;pointer-events:none}
+#bee .bFoot{margin:auto;display:flex;gap:12px;align-items:center;width:min(95%,1350px);padding:10px 0 18px;justify-content:center}
+#bee .bFoot .speech,#bee .bFeedback{width:auto;flex:1;padding:10px 28px 10px 16px;font-size:clamp(16px,1.45vw,23px)}
+#bee .bFeedback{border-color:#67ba22;box-shadow:0 4px #428616}
+#bee .bFeedback strong{color:#067043;margin-right:.5em}
+#bee .bFeedback:empty,#bee .bFoot .speech:has(+.bFeedback:not(:empty)){display:none}
+#bee .bFoot .speech:has(+.bFeedback:not(:empty)):not(.end){display:block}
+#bee .bFoot .speech:has(+.bFeedback:not(:empty)){max-width:38%}
+#bee .bFoot .speech:has(+.bFeedback:not(:empty)).duplicate{display:none}
+#bee .bFoot .bActions{flex-shrink:0}
+#bee .bFoot .btn{padding:7px 16px}
+#bee.frozen *{animation-play-state:paused!important}
+.beePrefs label{justify-content:space-between;padding:7px 0;font-weight:bold}
+@keyframes beeEntry{from{translate:120% -30%}}
+@keyframes beeBob{from{translate:0 -3%}to{translate:0 5%}}
+@keyframes beeStand{to{transform:rotate(-2deg) translateY(-2%)}}
+@keyframes beePop{from{scale:.72;opacity:.4}70%{scale:1.04}to{scale:1;opacity:1}}
+@keyframes beeScene{from{opacity:.35}to{opacity:1}}
+
+@media(max-aspect-ratio:1/1){
+ #bee .field{width:min(95%,76svh);grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 3%;padding:0}
+ #bee .bloom{width:min(100%,25svh)}
+ #bee .stem{display:none}
+ #bee .beeAsk{grid-template-columns:14% 72% 14%}
+ #bee .beeAsk h1{font-size:clamp(17px,3.4vw,28px);padding:24px 5%;min-height:110px}
+ #bee .bFoot{flex-direction:column;gap:9px}
+ #bee .bFoot .speech,#bee .bFoot .bFeedback{width:100%;max-width:100%!important}
+ #bee .bFoot .speech:has(+.bFeedback:not(:empty)):not(.end){display:none}
+ #bee .bStory{align-items:start;padding-top:5svh;padding-bottom:30svh}
+ #bee .center{width:89%;gap:2.5svh}
+ #bee .bStory>.cat{bottom:2%;left:1%;width:min(45%,31svh)}
+ #bee .bStory>.little{top:auto;bottom:5%;right:5%;width:min(33%,23svh)}
+ #bee .butter{left:4%;width:10%}
+ #bee .bush{width:36%;bottom:-2%}
+ #bee .sprouts{gap:1vw;bottom:0;left:15%}
+ #bee .sprouts .empty{width:19vw}
+ #bee .example img{width:20vw}
+ #bee .hive{top:auto;bottom:14%;width:24%}
+ #bee.b-home .little{top:auto;bottom:14%;left:24%;width:17%}
+ #bee .arrived{right:30%;bottom:2%;width:20%}
+}
+@media(max-width:700px) and (orientation:portrait){
+ #bee .bTop{font-size:15px;padding:4px;gap:3px}
+ #bee .bTop strong{white-space:normal;text-align:center;font-size:14px;padding:5px 7px;line-height:1.1}
+ #bee.playing .bTop{display:grid;grid-template-columns:44px 1fr auto}
+ #bee .bMeter{grid-row:2;grid-column:1/4;gap:15px;font-size:17px}
+ #bee .hjar{width:52px}
+ #bee .tools{gap:2px}
+ #bee .icon{height:44px}
+ #bee .bStory{padding-top:2svh}
+ #bee .center{width:94%}
+ #bee .beeAsk{width:100%;display:block;position:relative}
+ #bee .beeAsk .cat,#bee .perch{position:absolute;bottom:100%;left:1%;width:13%;max-width:53px}
+ #bee .perch{left:auto;right:2%}
+ #bee .beeAsk h1{width:99%;margin:auto;font-size:clamp(16px,4.45vw,23px);min-height:86px;padding:19px 7%}
+ #bee .field{gap:4px 2%}
+ #bee .bloom span{width:63%}
+ #bee .bloom.long span{width:96%;font-size:clamp(15px,8.7cqw,21px);padding:4px}
+ #bee .bloom b{font-size:13px}
+ #bee .bActions{gap:7px}
+ #bee .bFoot{padding:5px 0 12px}
+ #bee .btn,#bee .bFoot .btn{padding:6px 10px;gap:4px;font-size:16px;min-height:44px}
+ #bee .speech,#bee .bFoot .speech,#bee .bFeedback{font-size:16px;line-height:1.2;padding:9px 23px 9px 12px;border-radius:18px}
+ #bee .bFoot .speech,#bee .bFeedback{font-size:15px;padding-block:6px}
+ #bee .speech i{right:7px}
+ #bee .paths{width:94%}
+ #bee .petal{right:4%}
+}
+@media(orientation:landscape) and (max-height:600px){
+ #bee .bTop{padding:2px 1.5%;font-size:16px}
+ #bee .icon{height:44px}
+ #bee .hjar{width:48px}
+ #bee .beeAsk{grid-template-columns:13% 74% 13%}
+ #bee .beeAsk h1{font-size:clamp(15px,2.1vw,21px);min-height:68px;padding:14px 5%;line-height:1.1}
+ #bee .beeAsk .cat,#bee .perch{width:min(100%,19svh)}
+ #bee .field{padding:0}
+ #bee .bloom{width:min(100%,40svh)}
+ #bee .bloom span{font-size:clamp(15px,10cqw,19px)}
+ #bee .bloom.long span{width:110%;font-size:clamp(14px,8.7cqw,18px);padding:3px;border-radius:12px}
+ #bee .bloom b{font-size:12px;bottom:-3px}
+ #bee .stem{display:none}
+ #bee .bFoot{padding:6px 0 9px;width:97%}
+ #bee .speech,#bee .bFoot .speech,#bee .bFeedback{font-size:15px;line-height:1.14;padding:6px 22px 6px 10px;border-radius:15px}
+ #bee .bFoot .speech:has(+.bFeedback:not(:empty)):not(.end){display:none}
+ #bee .bActions{gap:7px}
+ #bee .btn,#bee .bFoot .btn{padding:4px 10px;gap:4px;font-size:15px;min-height:44px}
+ #bee .bStory{min-height:0;padding:5px 0 18px}
+ #bee .center{gap:10px;width:55%}
+ #bee .center h1{font-size:32px}
+ #bee.b-intro h1{font-size:12vh}
+ #bee.b-intro .center{margin-bottom:10vh}
+ #bee .paths button{font-size:18px;border-radius:17px;padding:2px 6%}
+ #bee .paths img{width:13%}
+ #bee .paths{gap:9px}
+ #bee .bPrize>img{width:15%}
+ #bee .bPrize .stars{font-size:30px}
+ #bee .center h2{font-size:21px}
+ #bee .bStory>.cat{left:-5%}
+}
+
+#bee.b-play,#bee.b-demo{animation:none}
+#bee .bloom span{position:relative}
+#bee .beeAsk{position:relative}
+#bee .beeAsk .perch{z-index:5}
+#bee .beeAsk h1{display:block}
+#bee .perch .beeTravel{max-width:108px}
+#bee .bFoot .speech.duplicate:has(+.bFeedback:not(:empty)){display:none}
+#bee .bloom:disabled:not(.lit){cursor:default}
+#bee .bActions .btn:disabled{opacity:.78}
+#bee .bStory .cat,#bee .bStory .little{will-change:translate}
+@media(max-width:700px) and (orientation:portrait){
+ #bee .bloom{width:min(100%,21.8svh)}
+ #bee .bStory{padding-bottom:27svh}
+ #bee .bTop strong{font-size:clamp(13px,3.8vw,16px)}
+ #bee .bloom.long span{font-size:clamp(14px,10.6cqw,21px);width:104%}
+ #bee .bloom b{bottom:-2%}
+ #bee .beeAsk .cat,#bee .perch{bottom:100%}
+ #bee .bStory>.cat{width:min(42%,29svh)}
+ #bee .beeAsk h1{padding-block:18px}
+ #bee .bFoot .bActions{gap:5px}
+}
+@media(max-width:350px) and (orientation:portrait){
+ #bee .bFoot .btn{font-size:14px;padding:4px 6px}
+ #bee .bloom.long span{font-size:13px}
+ #bee .beeAsk h1{font-size:15px;padding-block:15px}
+ #bee .bloom b{font-size:11px;bottom:-5%}
+ #bee .bFoot .speech,#bee .bFeedback{font-size:14px}
+}
+@media(orientation:landscape) and (max-height:600px){
+ #bee.b-reward .center{gap:7px;width:60%}
+ #bee.b-reward .center h1{font-size:26px}
+ #bee.b-reward .btn{font-size:14px;padding-inline:8px}
+ #bee.b-reward .bStory{padding:0 0 10px}
+ #bee.b-reward .bPrize>img{width:11%}
+ #bee.b-reward .bPrize .stars{font-size:25px}
+ #bee .bloom.long span{max-width:23vw}
+ #bee .bloom b{bottom:-5%}
+ #bee .bStory>.cat{left:-4%}
+ #bee.b-guide .center{width:60%}
+}
+@media(orientation:landscape) and (max-height:370px){
+ #bee .bloom{width:min(95%,37svh)}
+ #bee .bloom.long span{font-size:13px;line-height:1.08}
+ #bee .bloom b{font-size:11px;bottom:-7px}
+ #bee .beeAsk h1{font-size:14px;padding-block:11px;min-height:56px}
+ #bee .bFoot .speech,#bee .bFeedback{font-size:14px;padding-block:4px}
+ #bee .bFoot .btn{font-size:14px;padding-inline:5px}
+ #bee .bFoot{gap:6px}
+}
+
+
+#bee .bFoot .speech.silent:has(+.bFeedback:not(:empty)){display:none}
+@media(max-aspect-ratio:1/1),(max-height:600px){
+ #bee .bFoot .speech:not(.end,.duplicate,.silent):has(+.bFeedback:not(:empty)){display:block;max-width:100%}
+ #bee .bFoot .speech:not(.end,.duplicate,.silent)+.bFeedback:not(:empty){display:none}
+}

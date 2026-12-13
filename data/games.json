@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "G1-01",
+      "name": "Chuyến tàu từ vựng",
+      "description": "Xếp từ ngữ về nhà trường và thư viện vào đúng toa tàu.",
+      "goal": "Mở rộng và phân loại vốn từ về nhà trường, thư viện.",
+      "topic": "Nhà trường và thư viện",
+      "cover": "games/G1-01/assets/covers/game_cover.webp",
+      "url": "games/G1-01/index.html",
+      "maxStars": 3,
+      "order": 1,
+      "status": "active"
+    },
+    {
+      "id": "G1-02",
+      "name": "Bảng ô chữ kì diệu",
+      "description": "Tìm từ ngữ qua các ô chữ.",
+      "goal": "",
+      "topic": "",
+      "cover": "",
+      "url": "",
+      "maxStars": 3,
+      "order": 2,
+      "status": "soon"
+    },
+    {
+      "id": "G1-03",
+      "name": "Vườn hoa thời tiết",
+      "description": "Khám phá những từ ngữ chỉ thời tiết.",
+      "goal": "",
+      "topic": "",
+      "cover": "",
+      "url": "",
+      "maxStars": 3,
+      "order": 3,
+      "status": "soon"
+    },
+    {
+      "id": "G1-04",
+      "name": "Bản đồ đất nước mến yêu",
+      "description": "Mở rộng vốn từ về đất nước.",
+      "goal": "",
+      "topic": "",
+      "cover": "",
+      "url": "",
+      "maxStars": 3,
+      "order": 4,
+      "status": "soon"
+    },
+    {
+      "id": "G2-01",
+      "name": "Ong non tìm mật",
+      "description": "Cùng ong non khám phá từ ngữ.",
+      "goal": "Giải câu đố, giải nghĩa từ và hiểu nghĩa của từ trong câu.",
+      "topic": "Nghĩa của từ",
+      "cover": "games/G2-01/assets/cover_G2-01.webp",
+      "url": "games/G2-01/index.html",
+      "maxStars": 3,
+      "order": 5,
+      "status": "active"
+    },
+    {
+      "id": "G2-02",
+      "name": "Mảnh ghép tương đồng",
+      "description": "Tìm các từ có nghĩa giống nhau.",
+      "goal": "",
+      "topic": "",
+      "cover": "",
+      "url": "",
+      "maxStars": 3,
+      "order": 6,
+      "status": "soon"
+    },
+    {
+      "id": "G2-03",
+      "name": "Khám phá danh lam",
+      "description": "Làm quen với từ ngữ về danh lam thắng cảnh.",
+      "goal": "",
+      "topic": "",
+      "cover": "",
+      "url": "",
+      "maxStars": 3,
+      "order": 7,
+      "status": "soon"
+    },
+    {
+      "id": "G2-04",
+      "name": "Đôi bạn từ trái nghĩa",
+      "description": "Ghép các từ có nghĩa trái ngược nhau.",
+      "goal": "",
+      "topic": "",
+      "cover": "",
+      "url": "",
+      "maxStars": 3,
+      "order": 8,
+      "status": "soon"
+    },
+    {
+      "id": "G3-01",
+      "name": "Ếch con sang sông",
+      "description": "Cùng ếch con vượt qua thử thách từ ngữ.",
+      "goal": "",
+      "topic": "",
+      "cover": "",
+      "url": "",
+      "maxStars": 3,
+      "order": 9,
+      "status": "soon"
+    },
+    {
+      "id": "G3-02",
+      "name": "Vượt cầu đến trường",
+      "description": "Ôn luyện từ và câu trên đường đến trường.",
+      "goal": "Phân loại từ ngữ chỉ sự vật, hoạt động, đặc điểm và ghép câu.",
+      "topic": "Từ ngữ về trường học",
+      "cover": "games/G3-02/assets/cover_G3-02.webp",
+      "url": "games/G3-02/index.html",
+      "maxStars": 3,
+      "order": 10,
+      "status": "active"
+    },
+    {
+      "id": "G3-03",
+      "name": "Bức tranh núi rừng xanh tươi",
+      "description": "Tìm từ ngữ miêu tả cảnh núi rừng.",
+      "goal": "",
+      "topic": "",
+      "cover": "",
+      "url": "",
+      "maxStars": 3,
+      "order": 11,
+      "status": "soon"
+    },
+    {
+      "id": "G3-04",
+      "name": "Ghép thẻ gọi tên mưa và gió",
+      "description": "Nhận biết từ ngữ về mưa và gió.",
+      "goal": "",
+      "topic": "",
+      "cover": "",
+      "url": "",
+      "maxStars": 3,
+      "order": 12,
+      "status": "soon"
+    }
+  ]
+}
